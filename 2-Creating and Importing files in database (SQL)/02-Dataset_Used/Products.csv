@@ -1,0 +1,13 @@
+ProductID,ProductName,DepartmentID,Price
+P101,Laptop,D01,60000
+P102,Mobile Phone,D01,25000
+P103,Headphones,D01,3000
+P104,T-Shirt,D02,1200
+P105,Jeans,D02,2500
+P106,Mixer Grinder,D03,4500
+P107,Microwave,D03,12000
+P108,Football,D04,800
+P109,Cricket Bat,D04,1500
+P110,SQL Basics Book,D05,700
+P111,Novel,D05,500
+P112,Cookbook,D05,900
