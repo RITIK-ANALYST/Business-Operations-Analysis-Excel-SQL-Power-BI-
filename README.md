@@ -13,7 +13,7 @@ The project covers the complete analytics workflow, starting from data preparati
 - Top Customer generated ₹1.6M revenue.
 - Laptop category generated the highest revenue.
 - Average employee salary was ₹55.75K.
-- Electronics department had the highest salary expense.
+- Highest Revenue Generated in the Jaipur city and Lowest Salary Generated in Bhopalcity.
 - Every Year January Month Have Heighest sales.
 
 Dataset Information
